@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Álvaro Román Perea — Desarrollador Multiplataforma Junior</title>
+  <meta name="description" content="Portfolio de Álvaro Román Perea, desarrollador junior especializado en aplicaciones móviles (Kotlin/Java) y desarrollo web (PHP, MySQL). Creador de MATCH, app para organizar partidos de fútbol.">
+
+  <!-- Fuentes: cargadas localmente para optimizar rendimiento -->
+  <link rel="preload" href="assets/fonts/SpaceGrotesk-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner">
+      <a href="#inicio" class="navbar__logo">ÁLVARO<span>.</span>ROMÁN</a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#sobre-mi" class="navbar__link">Sobre mí</a></li>
+        <li><a href="#proyectos" class="navbar__link">Proyectos</a></li>
+        <li><a href="#skills" class="navbar__link">Skills</a></li>
+        <li><a href="#contacto" class="navbar__link navbar__link--cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</p>
+        <h1 class="hero__title">
+          Construyo aplicaciones <span class="hero__highlight">móviles y web</span> que resuelven problemas reales.
+        </h1>
+        <p class="hero__text">
+          Desarrollo apps nativas en Kotlin/Java conectadas a bases de datos remotas, y sitios y
+          herramientas web con PHP, MySQL y WordPress. Me gusta entender el problema antes de
+          escribir código, y diseñar en Figma antes de construir.
+        </p>
+        <div class="hero__actions">
+          <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+          <a href="#contacto" class="btn btn--ghost">Contactar</a>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <!-- Pizarra táctica SVG: signature element -->
+        <svg viewBox="0 0 500 600" class="tactic-board" preserveAspectRatio="xMidYMid meet">
+          <!-- Campo -->
+          <rect x="20" y="20" width="460" height="560" rx="12" class="tb-field" />
+          <line x1="20" y1="300" x2="480" y2="300" class="tb-line" />
+          <circle cx="250" cy="300" r="55" class="tb-line" />
+          <circle cx="250" cy="300" r="3" class="tb-dot" />
+          <rect x="150" y="20" width="200" height="90" class="tb-line" />
+          <rect x="150" y="490" width="200" height="90" class="tb-line" />
+
+          <!-- Nodos (jugadores) conectados como red táctica -->
+          <g class="tb-network">
+            <line x1="250" y1="540" x2="120" y2="430" class="tb-connector" />
+            <line x1="250" y1="540" x2="380" y2="430" class="tb-connector" />
+            <line x1="120" y1="430" x2="180" y2="300" class="tb-connector" />
+            <line x1="380" y1="430" x2="320" y2="300" class="tb-connector" />
+            <line x1="180" y1="300" x2="320" y2="300" class="tb-connector" />
+            <line x1="180" y1="300" x2="120" y2="170" class="tb-connector" />
+            <line x1="320" y1="300" x2="380" y2="170" class="tb-connector" />
+            <line x1="120" y1="170" x2="250" y2="80" class="tb-connector" />
+            <line x1="380" y1="170" x2="250" y2="80" class="tb-connector" />
+
+            <circle cx="250" cy="540" r="10" class="tb-node tb-node--gk" />
+            <circle cx="120" cy="430" r="10" class="tb-node" />
+            <circle cx="380" cy="430" r="10" class="tb-node" />
+            <circle cx="180" cy="300" r="10" class="tb-node" />
+            <circle cx="320" cy="300" r="10" class="tb-node" />
+            <circle cx="120" cy="170" r="10" class="tb-node" />
+            <circle cx="380" cy="170" r="10" class="tb-node" />
+            <circle cx="250" cy="80" r="10" class="tb-node tb-node--accent" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section class="about" id="sobre-mi">
+      <div class="section-header">
+        <span class="section-header__tag">Sobre mí</span>
+        <h2 class="section-header__title">Del aula al producto final</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con un perfil
+            full-stack orientado tanto al desarrollo móvil como al web. Me considero un desarrollador
+            metódico: antes de escribir código analizo el problema, defino la arquitectura y diseño
+            la experiencia de usuario.
+          </p>
+          <p>
+            Mi formación abarca todo el ciclo de vida del software: diseño de interfaces, desarrollo
+            de aplicaciones móviles y web, programación de backends y gestión de bases de datos
+            relacionales, además de despliegue en la nube y control de versiones. Esta base me
+            permite adaptarme tanto a proyectos móviles como a soluciones web completas.
+          </p>
+          <p>
+            Actualmente busco incorporarme a un equipo de desarrollo junior o colaborar como
+            freelance en proyectos donde pueda aportar esa visión transversal del producto, desde
+            la idea hasta su puesta en producción.
+          </p>
+        </div>
+
+        <ul class="about__highlights">
+          <li>
+            <span class="about__highlight-number">01</span>
+            <div>
+              <h3>Desarrollo móvil</h3>
+              <p>Android Studio con Kotlin/Java, React Native, integración con APIs y bases de datos remotas.</p>
+            </div>
+          </li>
+          <li>
+            <span class="about__highlight-number">02</span>
+            <div>
+              <h3>Backend &amp; bases de datos</h3>
+              <p>PHP, MySQL, control de versiones en GitHub y despliegue en Railway, con foco en estructuras de datos limpias.</p>
+            </div>
+          </li>
+          <li>
+            <span class="about__highlight-number">03</span>
+            <div>
+              <h3>Diseño UX/UI</h3>
+              <p>Prototipado en Figma antes de escribir una sola línea de código.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="projects" id="proyectos">
+      <div class="section-header">
+        <span class="section-header__tag">Proyectos</span>
+        <h2 class="section-header__title">Lo que he construido</h2>
+      </div>
+
+      <!-- Proyecto destacado (TFG) -->
+      <article class="project project--featured">
+        <div class="project__media">
+          <div class="project__scoreboard" aria-hidden="true">
+            <span class="project__scoreboard-label">Estado</span>
+            <span class="project__scoreboard-value">TFG · Finalizado</span>
+          </div>
+          <img src="assets/projects/futbol-app-mockup.png" alt="Mockup de MATCH, app de gestión de partidos de fútbol, mostrando el dashboard y la búsqueda de partidos" loading="lazy" width="600" height="500">
+        </div>
+
+        <div class="project__info">
+          <span class="project__type">App Móvil Nativa — Proyecto Fin de Grado (DAM)</span>
+          <h3 class="project__title">MATCH — App para organizar partidos de fútbol</h3>
+          <p class="project__problem">
+            <strong>El problema:</strong> organizar un partido informal entre amigos suele depender
+            de grupos de WhatsApp: mensajes perdidos, dudas sobre quién confirma, y la dificultad
+            de encontrar suficientes jugadores para modalidades como Fútbol 7 u 11.
+          </p>
+          <p class="project__solution">
+            <strong>La solución:</strong> aplicación nativa para Android que permite crear salas de
+            partido (5v5, 7v7 o 11v11), buscar e inscribirse en partidos públicos con control de
+            aforo en tiempo real, y registrar el resultado final, todo sincronizado con una API en
+            PHP conectada a una base de datos MySQL desplegada en Railway.
+          </p>
+          <p class="project__solution">
+            <strong>Valor técnico:</strong> incluye memoria técnica completa con análisis de
+            requisitos, arquitectura cliente-servidor, modelo relacional de la base de datos y
+            prototipado UX/UI previo en Figma, cubriendo el ciclo completo de desarrollo de software.
+          </p>
+
+          <ul class="project__stack" aria-label="Tecnologías utilizadas">
+            <li>Kotlin</li>
+            <li>Android Studio</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+            <li>Railway</li>
+            <li>Figma</li>
+          </ul>
+
+          <div class="project__actions">
+            <a href="assets/docs/memoria-tecnica-match.pdf" class="btn btn--primary" target="_blank" rel="noopener">Ver memoria técnica</a>
+            <a href="https://github.com/alvaroroomaan-ui" class="btn btn--ghost" target="_blank" rel="noopener">Repositorio GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Proyectos secundarios (placeholders escalables) -->
+      <!--<div class="project__grid">
+        <article class="project project--compact" >
+          <div class="project__media">
+            <img src="assets/projects/proyecto-2.png" alt="Mockup del segundo proyecto" loading="lazy" width="400" height="280">
+          </div>
+          <div class="project__info">
+            <span class="project__type">Próximamente</span>
+            <h3 class="project__title">Proyecto Web</h3>
+            <p class="project__problem">Descripción breve del problema que resuelve.</p>
+            <ul class="project__stack" aria-label="Tecnologías utilizadas">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>WordPress</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project project--compact"> 
+          <div class="project__media">
+            <img src="assets/projects/proyecto-3.png" alt="Mockup del tercer proyecto" loading="lazy" width="400" height="280">
+          </div>
+          <div class="project__info">
+            <span class="project__type">Próximamente</span>
+            <h3 class="project__title">Proyecto Python</h3>
+            <p class="project__problem">Descripción breve del problema que resuelve.</p>
+            <ul class="project__stack" aria-label="Tecnologías utilizadas">
+              <li>Python</li>
+              <li>JSON</li>
+            </ul>
+          </div>
+        </article>
+      </div> -->
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills" id="skills">
+      <div class="section-header">
+        <span class="section-header__tag">Stack técnico</span>
+        <h2 class="section-header__title">Herramientas que domino</h2>
+      </div>
+
+      <div class="skills__grid">
+        <div class="skills__group">
+          <h3 class="skills__group-title">Móvil</h3>
+          <ul class="skills__list">
+            <li>Android Studio</li>
+            <li>Kotlin</li>
+            <li>Java</li>
+            <li>XML</li>
+            <li>React Native</li>
+            <li>APIs REST</li>
+          </ul>
+        </div>
+
+        <div class="skills__group">
+          <h3 class="skills__group-title">Backend &amp; Datos</h3>
+          <ul class="skills__list">
+            <li>PHP</li>
+            <li>MySQL</li>
+            <li>Railway</li>
+            <li>JSON</li>
+            <li>Python</li>
+          </ul>
+        </div>
+
+        <div class="skills__group">
+          <h3 class="skills__group-title">Web</h3>
+          <ul class="skills__list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>WordPress</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+
+        <div class="skills__group">
+          <h3 class="skills__group-title">Diseño &amp; Control de versiones</h3>
+          <ul class="skills__list">
+            <li>Figma</li>
+            <li>GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="contact" id="contacto">
+      <div class="section-header">
+        <span class="section-header__tag">Contacto</span>
+        <h2 class="section-header__title">Hablemos de tu proyecto</h2>
+      </div>
+
+      <div class="contact__grid">
+        <p class="contact__text">
+          Estoy disponible para colaboraciones freelance y oportunidades como desarrollador junior.
+          Escríbeme y te responderé lo antes posible, o contáctame directamente en
+          <a href="mailto:alvaroroomaan@gmail.com" class="contact__email">alvaroroomaan@gmail.com</a>.
+        </p>
+
+        <form class="contact__form" id="contactForm" action="https://formspree.io/f/meewbogk" method="POST" novalidate>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form-field">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="form-field">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Álvaro Román Perea. Todos los derechos reservados.</p>
+    <ul class="footer__social">
+      <li><a href="https://github.com/alvaroroomaan-ui" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/alvaroroomaan-ui/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a></li>
+      <li><a href="mailto:alvaroroomaan@gmail.com" aria-label="Email">Email</a></li>
+    </ul>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
